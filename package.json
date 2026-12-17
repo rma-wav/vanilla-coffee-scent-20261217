@@ -1,0 +1,1 @@
+{"description":"Short luxury vanilla-coffee room scent recipe from ordinary kitchen ingredients, written deterministically to entry.txt.","license":"MIT","name":"vanilla-coffee-scent-20261217","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
